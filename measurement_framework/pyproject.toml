@@ -1,0 +1,18 @@
+[project]
+name = "measurement-framework"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Ramesh Balaji",email = "me@ramesh.tv"}
+]
+license = {text = "AGPLv3"}
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "hvplot (>=0.11.3,<0.12.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
