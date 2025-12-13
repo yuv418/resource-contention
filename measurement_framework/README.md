@@ -23,7 +23,7 @@ In `src/benchmarks`, there is currently one benchmark that runs a client and ser
 
 ## Running an Experiment
 
-Experiments are an abstraction that auto-compile, run dynamic analysis tools, and run different programs in a certain order. As an example:
+Experiments are an abstraction that auto-compile, run dynamic analysis tools, and run different programs in a certain order. As an example from `run_test.py`:
 
 ```python
 task_list = [
